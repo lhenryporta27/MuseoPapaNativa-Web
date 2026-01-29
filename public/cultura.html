@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cultura Viva y Comunidades - Museo Vivo de la Papa Nativa</title>
+    <link rel="icon" type="image/png" href="img/cultural/logoprincipal.png">
+    <link rel="stylesheet" href="css/styles.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+    <body>
+        <main>
+
+        <header class="navbar-louvre">
+        <div class="navbar-top">
+            <h1 class="navbar-title">Museo Vivo</h1>
+        </div>
+
+            <nav class="navbar-menu">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="infraestructura.html">Infraestructura</a></li>
+                    <li><a href="cultura.html" class="active">Cultura</a></li>
+                    <li><a href="economico.html">Económico</a></li>
+                    <li><a href="ambiental.html">Ambiental</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <section class="hero-cultural">
+            <div class="overlay"></div>
+            <div class="hero-text fade-in">
+                <h2>Cultura Viva y Comunidades del Proyecto</h2>
+                <p>Guardianes de la papa nativa, de la tierra y de la identidad andina.  
+                Cada comunidad mantiene vivas las tradiciones que fortalecen el Museo Vivo de la Papa Nativa.</p>
+            </div>
+        </section>
+
+        <section class="cultura-section">
+            <div class="cultura-container">
+                <div class="intro-cultural slide-up">
+                    <h3>Identidad, tradición y comunidad</h3>
+                    <p>
+                    El distrito de Pazos, en la provincia de Tayacaja – Huancavelica, es un territorio donde la vida comunal conserva la herencia de los pueblos andinos.
+                    En sus comunidades, el conocimiento ancestral se transmite a través de las costumbres, las festividades, las danzas y la agricultura.
+
+                    Las comunidades campesinas son el alma del Museo Vivo de la Papa Nativa: comparten su historia viva, su identidad cultural y la sabiduría que ha pasado de generación en generación.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="cultura-section" style="background-color:#fffaf3;">
+            <div class="cultura-container">
+                <div class="mapa-cultural fade-in">
+                    <img src="img/cultural/logo_pazos.png" alt="Mapa de las comunidades de Pazos" />
+                    <div class="mapa-info">
+                        <h4>Localización de las comunidades</h4>
+                        <ul>
+                            <li>
+                            Pazos se encuentra a 45 minutos de la ciudad de Huancayo, en el corazón de la sierra central del Perú.
+                            Su paisaje combina montañas, quebradas y zonas agrícolas donde predomina el cultivo de papa nativa en más de 3,000 metros sobre el nivel del mar.
+                            </li>
+                            <li>
+                            Su estructura comunal surgió tras la Reforma Agraria, conservando los valores de reciprocidad, solidaridad y trabajo colectivo que caracterizan al mundo andino.
+                            </li>
+                            <li>
+                            Las comunidades organizadas mantienen viva la relación espiritual con la Pachamama y la papa nativa, considerada un símbolo de vida, sabiduría y conexión con la tierra.
+                            </li>
+                            <li>
+                            Actualmente, participan en programas de turismo vivencial, conservación de semillas nativas y educación intercultural, reafirmando su identidad campesina y su compromiso con el desarrollo sostenible promovido por el Museo Vivo.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cultura-section">
+            <div class="cultura-container">
+                <div class="comunidades-cultural">
+                    <h3>Comunidades que dan vida al Museo Vivo</h3>
+                    <div class="comunidades-grid">
+
+                        <div class="comunidad-card">
+                            <img src="img/cultural/pazos.jpg" alt="Comunidad de Pazos">
+                            <div class="comunidad-info">
+                                <h4>PAZOS</h4>
+                                <p>
+                                    Pueblo principal y sede del Museo Vivo. Destaca por su organización comunal,  festividades agrícolas y la conservación de la papa nativa. Alberga la Gruta de la Virgen de la Papa y las Casas Calientes.
+                                </p>
+                                <div class="acciones">
+                                    <button class="btn-leer" onclick="abrirModal('modalPazos')">Leer más</button>
+                                    <a href="https://www.youtube.com/watch?v=cTuVMfsdG8U" target="_blank" class="btn-video">
+                                        <i class="fa-solid fa-play"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="comunidad-card">
+                            <img src="img/cultural/aymara1.jpg" alt="Comunidad Aymara">
+                            <div class="comunidad-info">
+                                <h4>SAN JOSE DE AYMARA</h4>
+                                <p>
+                                    Comunidad reconocida por su danza tradicional Papa Huaylas y su herencia cultural andina. Sus pobladores conservan técnicas agrícolas sostenibles y promueven la biodiversidad local.
+                                </p>
+                                <div class="acciones">
+                                    <button class="btn-leer" onclick="abrirModal('modalAymara')">Leer más</button>
+                                    <a href="https://www.youtube.com/watch?v=Cvff5zTKveM&t=3s" target="_blank" class="btn-video">
+                                        <i class="fa-solid fa-play"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="comunidad-card">
+                            <img src="img/cultural/vista1.jpg" alt="Comunidad Vista Alegre">
+                            <div class="comunidad-info">
+                                <h4>VISTA ALEGRE</h4>
+                                <p>
+                                    Pequeña comunidad rural que mantiene vivas las tradiciones familiares y el cultivo ecológico. Sus habitantes destacan por su tejido artesanal y su música andina.
+                                </p>
+                                <div class="acciones">
+                                    <button class="btn-leer" onclick="abrirModal('modalVistaAlegre')">Leer más</button>
+                                    <a href="https://www.youtube.com/watch?v=0O2jVNho5eo" target="_blank" class="btn-video">
+                                        <i class="fa-solid fa-play"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="comunidad-card">
+                            <img src="img/cultural/chuquitambo1.jpg" alt="Comunidad Chuquitambo">
+                            <div class="comunidad-info">
+                                <h4>CHUQUITAMBO</h4>
+                                <p>
+                                    Comunidad agrícola ubicada en la zona alta de Pazos. Conocida por su sistema tradicional de rotación de cultivos y su aporte en la conservación de semillas nativas de papa y maíz andino.
+                                </p>
+                                <div class="acciones">
+                                    <button class="btn-leer" onclick="abrirModal('modalChuquitambo')">Leer más</button>
+                                    <a href="https://www.youtube.com/watch?v=TUnYFiEtoyc" target="_blank" class="btn-video">
+                                        <i class="fa-solid fa-play"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="comunidad-card">
+                            <img src="img/cultural/collpatambo1.jpg" alt="Comunidad Collpatambo">
+                            <div class="comunidad-info">
+                                <h4>COLLPATAMBO</h4>
+                                <p>
+                                    Localidad de tradición agrícola y ganadera, destacada por la producción de papa, olluco y cebada en terrazas ecológicas. Su población mantiene costumbres comunales y prácticas de reciprocidad andina.
+                                </p>
+                                <div class="acciones">
+                                    <button class="btn-leer" onclick="abrirModal('modalCollpatambo')">Leer más</button>
+                                    <a href="https://www.youtube.com/watch?v=0NaeBaPRWF8" target="_blank" class="btn-video">
+                                        <i class="fa-solid fa-play"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="comunidad-card">
+                            <img src="img/cultural/coyllorpampa.jpg" alt="Comunidad Coyllorpampa">
+                            <div class="comunidad-info">
+                                <h4>COYLLORPAMPA</h4>
+                                <p>
+                                    Pequeña comunidad que destaca por su agricultura de altura y la producción de papa nativa en suelos ricos en minerales. Es reconocida por su compromiso con la reforestación y la educación ambiental.
+                                </p>
+                                <div class="acciones">
+                                    <button class="btn-leer" onclick="abrirModal('modalCoyllorpampa')">Leer más</button>
+                                    <a href="https://www.youtube.com/watch?v=LXmFBihc0VY" target="_blank" class="btn-video">
+                                        <i class="fa-solid fa-play"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="comunidad-card">
+                            <img src="img/cultural/cristobal1.jpg" alt="Comunidad San Cristobal de Ñahuin">
+                            <div class="comunidad-info">
+                                <h4>SAN CRISTÓBAL DE ÑAHUÍN</h4>
+                                <p>
+                                    Comunidad ubicada en la parte media del distrito, conocida por su agricultura diversificada y su organización comunal ejemplar. Mantiene tradiciones de fe, música y producción artesanal.
+                                </p>
+                                <div class="acciones">
+                                    <button class="btn-leer" onclick="abrirModal('modalSanCristobal')">Leer más</button>
+                                    <a href="https://www.youtube.com/watch?v=Zcet3X4OapM" target="_blank" class="btn-video">
+                                        <i class="fa-solid fa-play"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="comunidad-card">
+                            <img src="img/cultural/mullaca1.jpg" alt="Comunidad San Pedro de Mullaca">
+                            <div class="comunidad-info">
+                                <h4>SAN PEDRO DE MULLACA</h4>
+                                <p>
+                                    Comunidad agrícola situada en una zona fértil del distrito. Destaca por sus cultivos de papa, haba y maíz, y por su participación en ferias agroecológicas del Museo Vivo.
+                                </p>
+                                <div class="acciones">
+                                    <button class="btn-leer" onclick="abrirModal('modalSanPedro')">Leer más</button>
+                                    <a href="https://www.youtube.com/watch?v=1iWV_QElJeQ" target="_blank" class="btn-video">
+                                        <i class="fa-solid fa-play"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div id="modalPazos" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="cerrarModal('modalPazos')">&times;</span>
+                <h3>Comunidad de Pazos</h3>
+                <p>
+                    <b>Identidad agrícola y muralismo:</b><br>
+                    En Pazos se conservan más de 200 variedades de papa nativa, entre ellas la Chaulina, Yanagallo, Puka Capiak y Yawar Shongo.  
+                    Las viviendas comunales están decoradas con murales que representan la siembra, cosecha y fiestas agrícolas.  
+                    En ellos se destacan figuras de la Pachamama, los Apus tutelares y la Chakana, como símbolo de conexión espiritual con la tierra.<br><br>
+
+                    <b>Costumbres y festividades:</b><br>
+                    Cada año se celebra la Fiesta de la Papa, con danzas, ferias y rituales de agradecimiento a la tierra. Mujeres y niños pintan murales sobre la biodiversidad y la historia de las papas nativas, fortaleciendo el aprendizaje comunitario.<br><br>
+
+                    <b>Mitos y leyendas:</b><br>
+                    Según la tradición oral, algunas papas “poseen espíritu” y cambian de forma durante las noches.  
+                    Los agricultores marcan sus semillas con símbolos para protegerlas de los espíritus del frío y del agua, reflejando su profunda relación espiritual con la naturaleza.
+                </p>    
+                <img src="img/cultural/pazos3.jpeg" alt="Mural cultural de Pazos" class="modal-img">
+            </div>
+        </div>
+
+        <div id="modalAymara" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="cerrarModal('modalAymara')">&times;</span>
+                <h3>Comunidad de José de Aymara</h3>
+                <p>
+                    <b>Identidad y arte popular:</b><br>
+                    En Aymara, la cultura se expresa en la música, los tejidos y la danza. Las mujeres elaboran coloridos trajes con diseños que representan los ciclos agrícolas y la flora local, manteniendo viva la herencia de sus ancestros.<br><br>
+
+                    <b>Costumbres y festividades:</b><br>
+                    La danza Papa Huaylas es una celebración colectiva que simboliza la siembra y la cosecha. Cada año, la comunidad organiza encuentros culturales donde se integran canto, danza y gastronomía tradicional.<br><br>
+
+                    <b>Mitos y leyendas:</b><br>
+                    Los agricultores utilizan métodos naturales para proteger el suelo, empleando abonos orgánicos y sistemas de riego tradicionales. La comunidad también participa en la recolección y clasificación de semillas nativas para los bancos del Museo Vivo.
+                </p>
+                <img src="img/cultural/aymara.jpg" alt="Mural cultural de José de Aymara" class="modal-img">
+            </div>
+        </div>
+
+        <div id="modalVistaAlegre" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="cerrarModal('modalVistaAlegre')">&times;</span>
+                <h3>Comunidad de Vista Alegre</h3>
+                <p>
+                    <b>Identidad agrícola:</b><br>
+                    Vista Alegre cultiva papas nativas en terrazas ecológicas, empleando prácticas de conservación del agua y del suelo. Las familias combinan el trabajo agrícola con la elaboración de productos derivados como harinas y chips artesanales.<br><br>
+
+                    <b>Costumbres y festividades:</b><br>
+                    La comunidad celebra la Fiesta de la Virgen del Rosario, donde la música y la danza tradicional acompañan las ofrendas a la tierra. Estas celebraciones fortalecen la unión familiar y el sentido de pertenencia.<br><br>
+
+                    <b>Tradición viva:</b><br>
+                    Sus habitantes preservan técnicas ancestrales de tejido, cerámica y música andina. Los talleres comunales impulsan el aprendizaje intergeneracional, promoviendo la continuidad de los valores culturales y ecológicos del Museo Vivo.
+                </p>
+                <img src="img/cultural/vista-alegre.jpg" alt="Mural cultural Vista Alegre" class="modal-img">
+            </div>
+        </div>
+
+        <div id="modalChuquitambo" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="cerrarModal('modalChuquitambo')">&times;</span>
+                <h3>Comunidad de Chuquitambo</h3>
+                <p>
+                    <b>Identidad agrícola:</b><br>
+                    En Chuquitambo, la agricultura familiar sigue siendo el eje central de la vida comunal. Las familias trabajan en ayni y minka, cultivando diversas variedades de papa nativa y tubérculos andinos.<br><br>
+
+                    <b>Costumbres y festividades:</b><br>
+                    Durante la cosecha se realizan encuentros comunales y rituales de agradecimiento a la tierra. Las mujeres elaboran tejidos con motivos inspirados en la biodiversidad agrícola.<br><br>
+
+                    <b>Saberes locales:</b><br>
+                    Los mayores enseñan a los jóvenes técnicas de conservación de suelos y manejo natural de plagas, fortaleciendo la sostenibilidad del territorio.
+                </p>
+                <img src="img/cultural/pazos2.jpg" alt="Mural cultural Chiquitambo" class="modal-img">
+            </div>
+        </div>
+
+        <div id="modalCollpatambo" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="cerrarModal('modalCollpatambo')">&times;</span>
+                <h3>Comunidad de Collpatambo</h3>
+                <p>
+                    <b>Identidad productiva:</b><br>
+                    Collpatambo conserva antiguos andenes de cultivo y canales de riego construidos de manera colectiva. La comunidad promueve la diversificación agrícola y el intercambio de semillas con otras zonas.<br><br>
+
+                    <b>Costumbres:</b><br>
+                    Las mingas de siembra y cosecha reúnen a las familias en jornadas de trabajo compartido. Estas actividades fortalecen la unión social y el respeto por la tierra.<br><br>
+
+                    <b>Tradición viva:</b><br>
+                    Sus festividades incluyen música con quenas y tinyas, expresando la conexión espiritual con los Apus tutelares de la zona.
+                </p>
+                <img src="img/cultural/collpatambo2.jpg" alt="Mural cultural Collpatambo" class="modal-img">
+            </div>
+        </div>
+
+        <div id="modalCoyllorpampa" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="cerrarModal('modalCoyllorpampa')">&times;</span>
+                <h3>Comunidad de Coyllorpampa</h3>
+                <p>
+                    <b>Identidad productiva:</b><br>
+                    Coyllorpampa impulsa una producción agrícola responsable basada en el manejo sostenible del agua y la reforestación con especies nativas como queñuales y alisos.<br><br>
+
+                    <b>Costumbres y educación:</b><br>
+                    La comunidad promueve la educación ambiental desde las escuelas rurales, donde los estudiantes participan activamente en talleres comunales sobre biodiversidad, recolección de semillas y técnicas de siembra tradicional. Ademas, las familias se reúnen para intercambiar productos, celebrar la cosecha y fortalecer la unión comunal.<br><br>
+
+                    <b>Saberes locales:</b><br>
+                    Las familias practican el trueque y conservan semillas que han sido transmitidas por generaciones, fortaleciendo la seguridad alimentaria.
+                </p>
+                <img src="img/cultural/coyllorpampa2.jpg" alt="Mural cultural Coyllorpampa" class="modal-img">
+            </div>
+        </div>
+
+        <div id="modalSanCristobal" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="cerrarModal('modalSanCristobal')">&times;</span>
+                <h3>Comunidad de San Cristol de Ñahuin</h3>
+                <p>
+                    <b>Identidad y fe:</b><br>
+                    San Cristóbal de Ñahuín celebra cada año su fiesta patronal con procesiones, música y danzas que simbolizan la relación entre el trabajo agrícola y la espiritualidad andina.<br><br>
+
+                    <b>Producción local:</b><br>
+                    Destaca en la producción de papas nativas, maíz y hortalizas de altura. Sus talleres comunales promueven el tejido y la cerámica tradicional.<br><br>
+
+                    <b>Sabiduría comunal:</b><br>
+                    La organización local se basa en la solidaridad y el trabajo compartido, principios fundamentales del Museo Vivo.
+                </p>
+                <img src="img/cultural/cristobal2.jpeg" alt="Mural cultural San Cristobal de Ñahuin" class="modal-img">
+            </div>
+        </div>
+
+        <div id="modalSanPedro" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="cerrarModal('modalSanPedro')">&times;</span>
+                <h3>Comunidad de San Pedro de Mullaca</h3>
+                <p>
+                    <b>Identidad productiva:</b><br>
+                    San Pedro de Mullaca combina saberes ancestrales con prácticas modernas de riego y conservación de suelos, promoviendo una agricultura sostenible y respetuosa con el entorno.<br><br>
+
+                    <b>Costumbres:</b><br>
+                    Las familias celebran la Fiesta del Agua como acto de gratitud y renovación, acompañada de danzas y rituales que fortalecen la unión comunal y el respeto a la Pachamama.<br><br>
+
+                    <b>Saberes locales:</b><br>
+                    La comunidad realiza talleres de producción orgánica y educación ambiental, impulssando la seguridad alimentaria y la transmisión de conocimientos entre generaciones.
+                </p>
+                <img src="img/cultural/mullaca2.jpg" alt="Mural cultural San Pedro de Mullaca" class="modal-img">
+            </div>
+        </div>
+
+        <section class="tradiciones-section">
+            <div class="tradiciones-container">
+                <h3>Tradiciones y Festividades</h3>
+                <p class="intro-text">
+                    Las comunidades del distrito de Pazos mantienen vivas sus costumbres a través de fiestas agrícolas,
+                    rituales de agradecimiento y celebraciones religiosas que expresan su vínculo con la naturaleza y la fe andina.
+                </p>
+                <div class="tradicion-item">
+                    <div class="tradicion-text">
+                        <h4>“Papa Huaylas” – Rito a la Fertilidad</h4>
+                        <p>
+                            Cada febrero o marzo, durante el aporque de la papa, las familias realizan una gran faena comunal.
+                            Con tierra fértil, harina y serpentina, danzan el Papa Huaylas al ritmo de orquestas típicas,
+                            en agradecimiento a la Mama Pacha por los frutos de la tierra.
+                        </p>
+                        <p>
+                            Durante la cosecha se prepara la tradicional watia de papa. 
+                            Los jóvenes juegan con cáscaras y celebran el rito “Huma Lluti”,
+                            frotándose la cabeza con papa en señal de fertilidad y gratitud a la Madre Tierra.
+                        </p>
+                    </div>
+                    <div class="tradicion-img">
+                        <img src="img/cultural/heranzas1.png" alt="Papa Huaylas - cosecha y danza">
+                        <img src="img/cultural/heranzas2.png" alt="Mujeres en fiesta de la papa">
+                    </div>
+                </div>
+                <div class="tradicion-item reverse">
+                    <div class="tradicion-text">
+                        <h4>Herranza – Fiesta a los Apus y al Ganado</h4>
+                        <p>
+                            En julio y agosto se celebra la Herranza, un ritual donde se marca al ganado joven 
+                            y se pide permiso a los Apus (montañas) y lagunas tutelares como Yauliqocha y Toroqocha.
+                        </p>
+                        <p>
+                            Las familias ofrecen hojas de coca, chicha y música a los dioses protectores,
+                            adornando a los animales con cintas de colores y flores. 
+                            Es una expresión de respeto y reciprocidad hacia los espíritus andinos.
+                        </p>
+                    </div>
+                    <div class="tradicion-img">
+                        <img src="img/cultural/ganado1.jpg" alt="Músicos y danzantes en Herranza">
+                        <img src="img/cultural/ganado2.jpg" alt="Familia en fiesta de Herranza">
+                    </div>
+                </div>
+                <div class="tradicion-item">
+                    <div class="tradicion-text">
+                        <h4>Navidad en Honor a San José</h4>
+                        <p>
+                            En diciembre se celebra la Navidad en honor a San José, la Virgen María y el Niño Jesús.
+                            Los mayordomos organizan procesiones, orquestas y concursos de danzas.
+                        </p>
+                        <p>
+                            Participan los danzantes de tijeras y mayorales, quienes interpretan coreografías 
+                            que combinan devoción y destreza, simbolizando la unión de la fe católica y las raíces andinas.
+                        </p>
+                    </div>
+                    <div class="tradicion-img">
+                        <img src="img/cultural/navidad2.png" alt="Danzantes de tijeras">
+                        <img src="img/cultural/navidad1.png" alt="Danza de Navidad San José">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="papa-nativa-section">
+            <div class="papa-header">
+                <h2>El legado de la papa nativa del Perú</h2>
+                <p>
+                El Perú es el centro mundial de origen de la papa.  
+                En Huancavelica, las comunidades campesinas conservan un patrimonio agrícola invaluable: más de 450 variedades locales de papa nativa,
+                seleccionadas durante miles de años según su color, textura, resistencia y valor cultural.
+                Cada comunidad protege tipos específicos, adaptados a su suelo, clima y tradición.
+                </p>
+            </div>
+
+            <div class="papa-comunidades">
+                <div class="papa-comunidad-bloque">
+                    <div class="papa-grid">
+                        <div class="papa-card" onclick="abrirPapa('modal-p1')">
+                            <img src="img/cultural/papa1.png" alt="Papa Puka Sonqo">
+                            <span>Yuraq Maco</span>
+                        </div>
+
+                        <div class="papa-card" onclick="abrirPapa('modal-p2')">
+                            <img src="img/cultural/papa2.png" alt="Yana Papa">
+                            <span>Yuraq Tumbay</span>
+                        </div>
+
+                        <div class="papa-card" onclick="abrirPapa('modal-p3')">
+                            <img src="img/cultural/papa3.png" alt="Ccompis">
+                            <span>Runtus</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="papa-comunidad-bloque">
+                    <div class="papa-grid">
+                        <div class="papa-card" onclick="abrirPapa('modal-c1')">
+                            <img src="img/cultural/papa4.png" alt="Papa Huayro">
+                            <span>Kichka Matanka</span>
+                        </div>
+
+                        <div class="papa-card" onclick="abrirPapa('modal-c2')">
+                            <img src="img/cultural/papa5.png" alt="Perricholi">
+                            <span>Puka Dusis</span>
+                        </div>
+
+                        <div class="papa-card" onclick="abrirPapa('modal-c3')">
+                            <img src="img/cultural/papa6.png" alt="Morada Tinta">
+                            <span>Yana Wayru</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="papa-comunidad-bloque">
+                    <div class="papa-grid">
+                        <div class="papa-card" onclick="abrirPapa('modal-a1')">
+                            <img src="img/cultural/papa7.png" alt="Lukina">
+                            <span>Peruanita Wayru</span>
+                        </div>
+
+                        <div class="papa-card" onclick="abrirPapa('modal-a2')">
+                            <img src="img/cultural/papa8.png" alt="Kulli Papa">
+                            <span>Puka Sunqu Gaspar</span>
+                        </div>
+
+                        <div class="papa-card" onclick="abrirPapa('modal-a3')">
+                            <img src="img/cultural/papa9.png" alt="Mashua">
+                            <span>Allqa Walas</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="papa-comunidad-bloque">
+                    <div class="papa-grid">
+                        <div class="papa-card" onclick="abrirPapa('modal-v1')">
+                            <img src="img/cultural/papa10.png" alt="Wayru Papa">
+                            <span>Tuqra Papa</span>
+                        </div>
+
+                        <div class="papa-card" onclick="abrirPapa('modal-v2')">
+                            <img src="img/cultural/papa11.png" alt="Papa Sillun">
+                            <span>Yuraq Llumchuy Waqachi</span>
+                        </div>
+
+                        <div class="papa-card" onclick="abrirPapa('modal-v3')">
+                            <img src="img/cultural/papa12.png" alt="Papa Cacho">
+                            <span>Guindo Muru Llumchuy Waqachi</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div id="modal-p1" class="modal-papa">
+            <div class="modal-papa-content">
+                <span class="modal-close" onclick="cerrarPapa('modal-p1')">&times;</span>
+                <img src="img/cultural/modal1.png" class="modal-papa-img">
+                <h2>Yuraq Maco</h2>
+                <h4>INFORMACIÓN</h4>
+                <p>
+                    Probablemente se trata de un híbrido entre S. andigena
+                    x S. andigena que procede de la antigua hacienda Maco,
+                    Junín. En los años anteriores a 1960 fue una variedad
+                    exitosa. Actualmente es conservada por los agricultores
+                    de Huancavelica como una variedad nativa. Sus
+                    tubérculos son muy harinosos y apreciados por su
+                    excelente sabor. Luego de hervirlos se pelan con
+                    facilidad.
+                </p>
+                <h4>CARACTERÍSTICAS PRODUCTIVAS</h4>
+                <p>
+                La Yuraq Maco es una variedad nativa adaptada a las condiciones extremas de la sierra central. Se cultiva entre 3,600 y 4,200 m s.n.m., donde las temperaturas son frías y las heladas frecuentes. Presenta un ciclo de maduración temprana a semitardía, permitiendo cosechas entre los 4 y 5 meses después de la siembra.
+                </p>
+                <h4>CARACTERÍSTICAS ALIMENTICIAS</h4>
+                <p>
+                Los tubérculos de la Yuraq Maco son muy harinosos, con pulpa blanca y sabor suave y agradable. Al hervirse se pelan con facilidad, lo que la convierte en una papa ideal para preparaciones tradicionales. Es especialmente apreciada para watia, debido a que su textura seca y harinosa absorbe bien el calor del horno de tierra sin deshacerse por completo.
+                </p>
+                <h4>MITOS O LEYENDAS</h4>
+                <p>
+                En Huancavelica, la Yuraq Maco está asociada a significados de pureza, abundancia y verdad agrícola. Se dice que las papas blancas como esta pueden “mostrar el ánimo de la Pachamama”: Si los tubérculos crecen lisas y redondas, indican una buena relación con la tierra. Si presentan hoyuelos o deformaciones, se interpreta como un aviso de que la siembra no fue acompañada del ritual adecuado.     
+                </p>
+                <h4>COSTUMBRES</h4>
+                <p>
+                Fiesta del Aporque (Chaqmay Faena – Febrero/Marzo): Durante esta jornada comunitaria, los agricultores revisan el vigor de las plantas, y la Yuraq Maco es una de las variedades consideradas indicadores de fertilidad y buena campaña.
+                </p>
+            </div>
+        </div>
+
+        <div id="modal-p2" class="modal-papa">
+            <div class="modal-papa-content">
+                <span class="modal-close" onclick="cerrarPapa('modal-p2')">&times;</span>
+                <img src="img/cultural/modal2.png" class="modal-papa-img">
+                <h2>Yuraq Tumbay</h2>
+                <h4>INFORMACIÓN</h4>
+                <p>
+                    Es una variedad que se ha introducido del centro del
+                    Perú, principalmente del departamento de Huánuco
+                    donde existen diversas variedades llamadas Tumbay.
+                    Por ser escasa en el departamento de Huancavelica, es
+                    apreciada para trueque. No se adapta muy bien a la
+                    campaña grande de 6 a 7 meses en Huancavelica
+                    porque es una variedad precoz.
+                </p>
+                <h4>CARACTERÍSTICAS PRODUCTIVAS</h4>
+                <p>
+                Esta papa se cultiva entre los 3,200 y 4,000 metros de altitud y requiere condiciones menos frías que otras variedades nativas. Su maduración es tardía y demanda de seis a siete meses. Presenta plantas con flores violetas y centro amarillo. Su rendimiento es moderado, pero estable cuando el clima es favorable, y su presencia contribuye a la diversidad de papas nativas en la región.
+                </p>
+                <h4>CARACTERÍSTICAS ALIMENTICIAS</h4>
+                <p>
+                La Yuraq Tumbay tiene pulpa clara, sabor suave y textura moderadamente harinosa. Se cocina bien sin deshacerse, por lo que es ideal sancochada, en sopas o guisos, y también en preparaciones al vapor u horno. Es apreciada en comidas familiares por su sabor agradable y consistencia firme.
+                </p>
+                <h4>MITOS O LEYENDAS</h4>
+                <p>
+                Por ser una papa blanca, se asocia con pureza y armonía. Como suele llegar a Huancavelica mediante el trueque, se cree que trae consigo la energía de otra tierra. Su ciclo largo alimenta la idea de que “viaja profundo” antes de brotar, simbolizando paciencia y sabiduría.  
+                </p>
+                <h4>COSTUMBRES</h4>
+                <p>
+                Participa en el aporque o Chaqmay Faena, donde los agricultores observan su desarrollo. Es apreciada en ferias de trueque por su escasez en la región y se utiliza en pequeñas ofrendas a la Pachamama debido a su color blanco. También está presente en comidas comunales durante la época de cosecha.
+                </p>
+            </div>
+        </div>
+
+        <div id="modal-p3" class="modal-papa">
+            <div class="modal-papa-content">
+                <span class="modal-close" onclick="cerrarPapa('modal-p3')">&times;</span>
+                <img src="img/cultural/modal3.png" class="modal-papa-img">
+                <h2>Runtus</h2>
+                <h4>INFORMACIÓN</h4>
+                <p>
+                    Los tubérculos de esta variedad son muy apreciados
+                    por su alto contenido de materia seca. Runtus significa
+                    huevo y alude a la forma del tubérculo y al color
+                    amarillo yema de huevo de la pulpa. Es una variedad
+                    con demanda estable en los mercados regionales.
+                </p>
+                <h4>CARACTERÍSTICAS PRODUCTIVAS</h4>
+                <p>
+                La Runtus es una variedad que se adapta bien a las zonas altoandinas de Huancavelica, donde se cultiva entre los 3,500 y 4,200 metros de altitud. Presenta un crecimiento saludable en suelos fríos y resiste bien las variaciones climáticas comunes en la sierra. Su ciclo es de duración media y ofrece rendimientos constantes gracias a su buena cantidad de materia seca. La planta presenta flores blancas con centro amarillo, un rasgo distintivo de esta variedad.
+                </p>
+                <h4>CARACTERÍSTICAS ALIMENTICIAS</h4>
+                <p>
+                La Runtus destaca por su pulpa amarilla intensa, su textura seca y su capacidad para mantener firmeza después de la cocción. Es ideal para platos como watia, sancochado, guisos y sopas espesas, ya que absorbe bien los sabores y no se deshace con facilidad. Su sabor es agradable y ligeramente dulce, lo que la convierte en una papa muy buscada en ferias y mercados locales.
+                </p>
+                <h4>MITOS O LEYENDAS</h4>
+                <p>
+                Por su forma y color relacionados al “huevo”, los agricultores la asocian con fertilidad, abundancia y protección familiar. Se dice que incluir Runtus en la primera cosecha del año atrae prosperidad al hogar, y su pulpa amarilla simboliza energía, fuerza y buen augurio para las campañas agrícolas.    
+                </p>
+                <h4>COSTUMBRES</h4>
+                <p>
+                La Runtus se consume con frecuencia en watias comunales, especialmente durante épocas de cosecha, donde su textura seca es muy valorada. También forma parte de comidas festivas en celebraciones locales y es utilizada en trueques entre comunidades por su calidad y su buen rendimiento culinario. En rituales de agradecimiento a la Pachamama, su color amarillo se asocia con la luz y la prosperidad.
+                </p>
+            </div>
+        </div>
+
+        <div id="modal-c1" class="modal-papa">
+            <div class="modal-papa-content">
+                <span class="modal-close" onclick="cerrarPapa('modal-c1')">&times;</span>
+                <img src="img/cultural/modal4.png" class="modal-papa-img">
+                <h2>Kichka Matanka</h2>
+                <h4>INFORMACIÓN</h4>
+                <p>
+                    Cuentan los agricultores que se trata de una “papa
+                    antigua” que se cultiva desde la época de los abuelos.
+                    Los ojos en los tubérculos generalmente se concentran
+                    sólo en la parte distal o cabeza.
+                </p>
+                <h4>CARACTERÍSTICAS PRODUCTIVAS</h4>
+                <p>
+                Esta papa se adapta bien a las zonas frías y elevadas de Huancavelica, donde crece entre los 3,600 y 4,200 metros de altitud. Presenta un ciclo de producción de duración media y un cultivo resistente a heladas y cambios bruscos de temperatura. Su planta produce flores violetas con centro amarillo y ofrece rendimientos moderados pero estables. La concentración de ojos en la parte superior del tubérculo es un rasgo distintivo que facilita su identificación en la chacra.
+                </p>
+                <h4>CARACTERÍSTICAS ALIMENTICIAS</h4>
+                <p>
+                La Kichka Matanka posee pulpa de color crema con vetas rosadas, lo que le da un aspecto atractivo al momento de ser cortada. Su textura es suave y ligeramente harinosa, adecuada para sancochados, guisos y sopas típicas de la sierra. Ofrece un sabor agradable y se cocina con facilidad, manteniendo una consistencia firme sin deshacerse.
+                </p>
+                <h4>MITOS O LEYENDAS</h4>
+                <p>
+                Al tratarse de una “papa antigua”, se le atribuye un valor especial dentro de la memoria agrícola. Los agricultores creen que esta papa mantiene la fortaleza y la sabiduría de sus antepasados, ya que ha acompañado a las familias durante muchas generaciones. Su forma y la posición de sus ojos dieron origen a la idea de que es una papa que “mira hacia arriba”, simbolizando protección y guía espiritual para la chacra.    
+                </p>
+                <h4>COSTUMBRES</h4>
+                <p>
+                La Kichka Matanka suele aparecer en comidas familiares durante la cosecha y se utiliza en watias comunales por su buena textura y sabor. También forma parte del intercambio de semillas entre agricultores, pues se considera una variedad que no debe perderse. En rituales de agradecimiento a la Pachamama, se ofrece como símbolo de continuidad y tradición debido a su origen ancestral.
+                </p>
+            </div>
+        </div>
+
+        <div id="modal-c2" class="modal-papa">
+            <div class="modal-papa-content">
+                <span class="modal-close" onclick="cerrarPapa('modal-c2')">&times;</span>
+                <img src="img/cultural/modal5.png" class="modal-papa-img">
+                <h2>Puka Dusis</h2>
+                <h4>INFORMACIÓN</h4>
+                <p>
+                La Puka Dusis es una papa muy apreciada en Huancavelica por su buen sabor y su pulpa clara con vetas moradas. Es consumida principalmente hervida y forma parte de la tradición alimentaria de varias comunidades. Su nombre tiene interpretaciones distintas: algunos agricultores lo relacionan con el número doce por la cantidad de ojos del tubérculo, mientras que en zonas quechuas se le llama “dusi” como un nombre local.
+                </p>
+                <h4>CARACTERÍSTICAS PRODUCTIVAS</h4>
+                <p>
+                Se adapta bien a zonas frías entre los 3,500 y 4,200 metros de altitud. Presenta flores de color morado intermedio y un crecimiento decumbente. Su rendimiento es moderado pero estable, y los tubérculos suelen tener varios ojos profundos, un rasgo característico de esta variedad.
+                </p>
+                <h4>CARACTERÍSTICAS ALIMENTICIAS</h4>
+                <p>
+                Es una papa de textura suave y sabor agradable, ideal para consumir sancochada y para potajes tradicionales. Mantiene su forma al hervirse y su color interno la hace atractiva en platos familiares y festivos.
+                </p>    
+                <h4>MITOS O LEYENDAS</h4>
+                <p>
+                Se asocia con la abundancia debido a sus múltiples ojos y con la unión familiar por su color rojizo, relacionado simbólicamente con la celebración y la alegría. 
+                </p>
+                <h4>COSTUMBRES</h4>
+                <p>
+                En Chopcca se utiliza en el plato tradicional saqta mati, preparado en matrimonios como gesto de respeto hacia la madre de la novia. También se consume en watias y celebraciones comunales, donde es bien valorada por su sabor y presentación.
+                </p>
+            </div>
+        </div>
+
+        <div id="modal-c3" class="modal-papa">
+            <div class="modal-papa-content">
+                <span class="modal-close" onclick="cerrarPapa('modal-c3')">&times;</span>
+                <img src="img/cultural/modal6.png" class="modal-papa-img">
+                <h2>Yana Wayru</h2>
+                <h4>INFORMACIÓN</h4>
+                <p>
+                    La Yana Wayru pertenece al grupo de papas conocido como Wayru, variedades que suelen tener gran presencia en mercados por su calidad. Sin embargo, a diferencia de otros wayrus comerciales, la Yana Wayru no se cultiva con fines comerciales sino de autoconsumo familiar. Su piel oscura y su forma alargada la identifican rápidamente en las chacras altoandinas, donde es apreciada por su resistencia y por su valor como variedad tradicional.
+                </p>
+                <h4>CARACTERÍSTICAS PRODUCTIVAS</h4>
+                <p>
+                Es una papa muy bien adaptada a las alturas de Huancavelica, donde crece entre los 3,600 y 4,200 metros. Su ciclo es de duración media y muestra buena tolerancia al frío y a las heladas. Presenta plantas vigorosas con flores moradas y es una variedad rústica, capaz de producir incluso en condiciones difíciles. Aunque no se cultiva en grandes extensiones, su rendimiento familiar suele ser estable.
+                </p>
+                <h4>CARACTERÍSTICAS ALIMENTICIAS</h4>
+                <p>
+                La Yana Wayru tiene pulpa clara y sabor suave, con una textura que se mantiene firme al hervirse. Es ideal para consumirla sancochada, en sopas y en guisos tradicionales. Su piel oscura contrasta con su interior claro, lo que la hace visualmente atractiva. Se cocina rápido y conserva bien su consistencia, lo que la vuelve práctica para el consumo diario.
+                </p>
+                <h4>MITOS O LEYENDAS</h4>
+                <p>
+                Como muchas papas de color oscuro, se cree que la Yana Wayru simboliza fuerza y protección. Entre los agricultores, existe la idea de que esta variedad “aguanta el frío como la gente fuerte”, por lo que se asocia con resistencia y buena fortuna en campañas difíciles. Su color negro (yana) también se vincula a la tierra profunda y a la energía protectora de los Apus.   
+                </p>
+                <h4>COSTUMBRES</h4>
+                <p>
+                La Yana Wayru suele consumirse en comidas familiares durante la cosecha, especialmente en watias donde su sabor destaca. También se intercambia entre agricultores como semilla de confianza por su rusticidad. En algunas comunidades se ofrece en pequeños pagos a la Pachamama, valorando su color oscuro como símbolo de conexión con la tierra.
+                </p>
+            </div>
+        </div>
+
+        <div id="modal-a1" class="modal-papa">
+            <div class="modal-papa-content">
+                <span class="modal-close" onclick="cerrarPapa('modal-a1')">&times;</span>
+                <img src="img/cultural/modal7.png" class="modal-papa-img">
+                <h2>Peruanita Wayru</h2>
+                <h4>INFORMACIÓN</h4>
+                <p>
+                    La Peruanita Wayru, también conocida como Suytu Peruano, recibe su nombre por la combinación de colores de sus tubérculos, similar a la variedad Peruanita, y por su forma alargada característica del grupo Wayru. Es una papa reconocida en las comunidades por su apariencia llamativa y su ancestral presencia en las chacras altoandinas.
+                </p>
+                <h4>CARACTERÍSTICAS PRODUCTIVAS</h4>
+                <p>
+                Se adapta bien a las zonas frías de Huancavelica, creciendo entre los 3,500 y 4,200 metros de altitud. Presenta un ciclo de producción de duración media y un cultivo resistente al frío y a las heladas ligeras. Su tubérculo alargado con franjas rojizas y amarillas es su rasgo más distintivo. Produce rendimientos moderados y es una variedad rústica, capaz de desarrollarse incluso en suelos de poca fertilidad.
+                </p>
+                <h4>CARACTERÍSTICAS ALIMENTICIAS</h4>
+                <p>
+                La Peruanita Wayru tiene pulpa clara, textura firme y un sabor agradable, lo que la hace ideal para sancochados, sopas y guisos tradicionales. Conserva bien su consistencia después de la cocción y es muy apreciada en comidas familiares debido a su suavidad y buen aroma.
+                </p>
+                <h4>MITOS O LEYENDAS</h4>
+                <p>
+                Por sus colores intensos, se cree que esta papa simboliza alegría y renovación. Algunos agricultores dicen que es una papa “de buen augurio” porque sus tonalidades rojizas representan energía y vitalidad. Su forma alargada, característica del grupo Wayru, está asociada a la idea de continuidad y resistencia en las campañas agrícolas.   
+                </p>
+                <h4>COSTUMBRES</h4>
+                <p>
+                Es común en watias, almuerzos familiares y festividades comunales. Gracias a su color y su firmeza al cocinarse, suele estar presente en platos tradicionales y en reuniones donde se busca mostrar la diversidad de papas nativas. También se intercambia como semilla entre agricultores, siendo valorada como una variedad que mantiene vigor y buena producción.
+                </p>
+            </div>
+        </div>
+
+        <div id="modal-a2" class="modal-papa">
+            <div class="modal-papa-content">
+                <span class="modal-close" onclick="cerrarPapa('modal-a2')">&times;</span>
+                <img src="img/cultural/modal8.png" class="modal-papa-img">
+                <h2>Puka Sunqu Gaspar</h2>
+                <h4>INFORMACIÓN</h4>
+                <p>
+                    La Puka Sunqu Gaspar pertenece al grupo Gaspar, variedades conocidas por tener ojos profundos que dificultan el pelado pero que destacan por su excelente sabor. Es una papa muy apreciada en las familias de Huancavelica, especialmente por su textura suave y por el característico color rojizo de su piel. En la región de Chopcca tiene un valor cultural importante debido a su presencia en platos tradicionales.
+                </p>
+                <h4>CARACTERÍSTICAS PRODUCTIVAS</h4>
+                <p>
+                Es una papa bien adaptada a los pisos altoandinos, creciendo entre los 3,600 y 4,200 metros de altitud. Su ciclo es de duración media y la planta presenta flores moradas pálidas. Los tubérculos tienen ojos profundos, rasgo típico del grupo Gaspar. Su rendimiento es moderado, pero muy estable cuando se cultiva en suelos fríos y bien drenados.
+                </p>
+                <h4>CARACTERÍSTICAS ALIMENTICIAS</h4>
+                <p>
+                Esta variedad es reconocida por su sabor agradable y su consistencia suave al cocinarse. Aunque sus ojos profundos la hacen más difícil de pelar, su calidad gastronómica la convierte en una papa ideal para sancochados, guisos y platos festivos. Su color y textura la vuelven muy apreciada en almuerzos comunales y comidas especiales.
+                </p>
+                <h4>MITOS O LEYENDAS</h4>
+                <p>
+                Por pertenecer al grupo Gaspar, al que se atribuyen papas “de corazón fuerte”, se cree que esta variedad simboliza coraje y energía. Su color rojizo (puka) está asociado a la vitalidad y a la fuerza que protege a la chacra. En varias comunidades se considera una papa que acompaña trabajos duros y celebraciones importantes.   
+                </p>
+                <h4>COSTUMBRES</h4>
+                <p>
+                En la región de Chopcca se utiliza para preparar un almuerzo especial llamado merienda o quqa, servido en la competencia tradicional wija wantuy, donde los jóvenes cargan un tronco pesado para demostrar fuerza y resistencia. La Puka Sunqu Gaspar se consume en este evento por su valor simbólico y por su energía alimenticia. También se usa en watias y reuniones comunales por su sabor destacado.
+                </p>
+            </div>
+        </div>
+
+        <div id="modal-a3" class="modal-papa">
+            <div class="modal-papa-content">
+                <span class="modal-close" onclick="cerrarPapa('modal-a3')">&times;</span>
+                <img src="img/cultural/modal9.png" class="modal-papa-img">
+                <h2>Allqa Walas</h2>
+                <h4>INFORMACIÓN</h4>
+                <p>
+                    La Allqa Walas es una papa muy harinosa y apreciada por su sabor, pero también es conocida por ser susceptible al papa kuru o gorgojo de los Andes. Los agricultores señalan que antiguamente fue una variedad muy común en la zona, aunque hoy es difícil encontrarla porque necesita suelos descansados o tierras negras fértiles, con poca presencia de gorgojo. Su piel bicolor y su forma alargada la hacen fácilmente reconocible en las chacras altoandinas.
+                </p>
+                <h4>CARACTERÍSTICAS PRODUCTIVAS</h4>
+                <p>
+                Crece mejor en terrenos ricos y bien descansados, entre los 3,500 y 4,200 metros de altitud. Es sensible a plagas como el gorgojo, por lo que requiere campos limpios y manejos cuidadosos. Presenta un ciclo de crecimiento de duración media y un tubérculo alargado con manchas amarillas y rojizas, característica típica de esta variedad. Su rendimiento puede ser bueno cuando se cultiva en suelos fértiles y bien rotados.
+                </p>
+                <h4>CARACTERÍSTICAS ALIMENTICIAS</h4>
+                <p>
+                La Allqa Walas destaca por su textura muy harinosa y su sabor suave. Es una papa ideal para sancochados, watias y preparaciones tradicionales donde se busca una papa seca y de buena consistencia. Su pulpa clara cocina rápido y se deshace ligeramente, lo que la hace perfecta para sopas espesas y guisos.
+                </p>
+                <h4>MITOS O LEYENDAS</h4>
+                <p>
+                Se dice que la Allqa Walas es una papa “celosa de su tierra”, porque solo produce bien en suelos negros y descansados. Por esa razón, los agricultores creen que esta papa “habla con la tierra”, y si el suelo no está en buen estado, simplemente no da buena cosecha. Su piel bicolor se asocia con equilibrio entre fuerza y delicadeza.     
+                </p>
+                <h4>COSTUMBRES</h4>
+                <p>
+                En comunidades altoandinas, la Allqa Walas suele usarse en watias familiares y comidas especiales durante la época de cosecha. Debido a su sabor y a su textura harinosa, es una de las papas preferidas para compartir en reuniones y en ferias de productos locales. Cuando se encuentra buena semilla, suele intercambiarse entre agricultores como una papa valiosa y de tradición antigua.
+                </p>
+            </div>
+        </div>
+
+        <div id="modal-v1" class="modal-papa">
+            <div class="modal-papa-content">
+                <span class="modal-close" onclick="cerrarPapa('modal-v1')">&times;</span>
+                <img src="img/cultural/modal10.png" class="modal-papa-img">
+                <h2>Tuqra Papa</h2>
+                <h4>INFORMACIÓN</h4>
+                <p>
+                    Su nombre proviene de la tuqra, una pequeña bola hecha de cal y ceniza vegetal usada tradicionalmente para potenciar el efecto de la coca. Los agricultores la llaman así porque el tubérculo recuerda la forma redondeada y compacta de la tuqra. Es una papa tradicional de zonas altoandinas y apreciada por su color morado intenso.
+                </p>
+                <h4>CARACTERÍSTICAS PRODUCTIVAS</h4>
+                <p>
+                Se adapta bien a suelos fríos y elevaciones entre 3,600 y 4,300 metros. Presenta buen vigor de planta y un ciclo de crecimiento medio. Es resistente al clima de altura y produce tubérculos pequeños pero consistentes. Su piel oscura y sus ojos superficiales la hacen fácil de identificar.
+                </p>
+                <h4>CARACTERÍSTICAS ALIMENTICIAS</h4>
+                <p>
+                Posee pulpa morada intensa y una textura firme que se mantiene bien en cocciones prolongadas. Es ideal para sancochados, sopas y platos tradicionales donde se busca color y sabor. Su tonalidad interna la convierte en una papa especial para preparaciones festivas.
+                </p>
+                <h4>MITOS O LEYENDAS</h4>
+                <p>
+                Por asociarse a la tuqra, se cree que esta papa simboliza energía y fortaleza, atributos vinculados a las hojas de coca en la cultura andina. Algunos agricultores dicen que es una papa que “da fuerza para el trabajo”, especialmente para faenas comunales.     
+                </p>
+                <h4>COSTUMBRES</h4>
+                <p>
+                Se usa en watias y en comidas comunales donde se comparten variedades de papa nativa. Su llamativo color morado la hace apreciada en celebraciones y ferias locales. A veces se intercambia entre familias como símbolo de vitalidad y buena cosecha.
+                </p>
+            </div>
+        </div>
+
+        <div id="modal-v2" class="modal-papa">
+            <div class="modal-papa-content">
+                <span class="modal-close" onclick="cerrarPapa('modal-v2')">&times;</span>
+                <img src="img/cultural/modal11.png" class="modal-papa-img">
+                <h2>Yuraq Llumchuy Waqachi</h2>
+                <h4>INFORMACIÓN</h4>
+                <p>
+                    La Yuraq Llumchuy Waqachi es una papa tradicional muy conocida por su forma irregular y por ser difícil de pelar. Antiguamente, en algunas comunidades, se usaba para poner a prueba la habilidad de las muchachas o nueras para el matrimonio: solo quienes lograban pelarla bien “pasaban la prueba”. Aunque esta costumbre ya no se practica, la papa mantiene su valor cultural e histórico en Huancavelica.
+                </p>
+                <h4>CARACTERÍSTICAS PRODUCTIVAS</h4>
+                <p>
+                Se adapta muy bien a los climas fríos de la sierra, creciendo entre 3,500 y 4,200 metros. Su planta es resistente y de ciclo medio. Produce tubérculos de apariencia muy irregular, con protuberancias marcadas, lo que la distingue fácilmente de otras variedades. Su rendimiento suele ser moderado, estable en campañas tradicionales.
+                </p>
+                <h4>CARACTERÍSTICAS ALIMENTICIAS</h4>
+                <p>
+                A pesar de su forma complicada, tiene una pulpa clara y un sabor agradable. Es ideal para sancochados, sopas y guisos, y se cocina relativamente rápido. Su textura es suave y ligeramente harinosa, lo que la hace apreciada en la cocina familiar.
+                </p>
+                <h4>MITOS O LEYENDAS</h4>
+                <p>
+                Esta variedad está ligada al antiguo rito de “probar” a la futura esposa, representando habilidad, paciencia y compromiso. Su nombre, que significa “la que hace llorar al pelarla”, refleja tanto su dificultad como su simbolismo cultural. Es considerada una papa que trae unión y equilibrio al hogar.    
+                </p>
+                <h4>COSTUMBRES</h4>
+                <p>
+                Hoy se utiliza principalmente en comidas comunales, watias y eventos familiares. Se comparte como una papa de tradición ancestral y es muy apreciada por su sabor. A veces se intercambia como semilla entre comunidades por su historia y valor simbólico.
+                </p>
+            </div>
+        </div>
+
+        <div id="modal-v3" class="modal-papa">
+            <div class="modal-papa-content">
+                <span class="modal-close" onclick="cerrarPapa('modal-v3')">&times;</span>
+                <img src="img/cultural/modal12.png" class="modal-papa-img">
+                <h2>Guindo Muru Llumchuy Waqachi</h2>
+                <h4>INFORMACIÓN</h4>
+                <p>
+                    El Guindo Muru Llumchuy Waqachi es una variante del tradicional Llumchuy Waqachi, conocido por su forma muy irregular y difícil de pelar. En tiempos antiguos, este tipo de papa era usado para poner a prueba la habilidad de las muchachas o nueras para el matrimonio: solo quienes lograban pelarla bien “pasaban la prueba”.
+                </p>
+                <h4>CARACTERÍSTICAS PRODUCTIVAS</h4>
+                <p>
+                Es una papa resistente, adaptada a zonas frías entre los 3,500 y 4,200 metros de altitud. Su ciclo es de duración media y la planta muestra buena tolerancia a heladas. Produce tubérculos alargados y muy deformados, con piel rojiza o guinda. Aunque su rendimiento no es muy alto, es estable en condiciones tradicionales de cultivo en altura.
+                </p>
+                <h4>CARACTERÍSTICAS ALIMENTICIAS</h4>
+                <p>
+                Tiene pulpa clara y sabor suave. A pesar de su forma complicada, se cocina bien y es apreciada en sancochados, guisos y watias. Su textura es un poco menos harinosa que otras variedades blancas, pero mantiene buena consistencia tras la cocción.
+                </p>
+                <h4>MITOS O LEYENDAS</h4>
+                <p>
+                Esta papa conserva el simbolismo del Llumchuy Waqachi, asociado al ritual femenino de habilidad y paciencia. Su forma difícil representa prueba, destreza y fortaleza. El color guinda se relaciona con energía y vitalidad, por lo que se considera una papa que atrae unión y buena convivencia familiar.     
+                </p>
+                <h4>COSTUMBRES</h4>
+                <p>
+                Se utiliza principalmente en watias familiares y comidas comunales. Por su historia cultural, también se intercambia como semilla especial entre agricultores que buscan mantener vivas las variedades tradicionales. En algunas zonas aún se la considera una papa simbólica para celebraciones y encuentros familiares.
+                </p>
+            </div>
+        </div>
+
+        <section class="indicadores-cultural fade-in">
+            <div class="indicadores-overlay"></div>
+            <div class="indicadores-container">
+                <h3>Indicadores y realidad social</h3>
+                <div class="indicadores-grid">
+                    <div class="indicador">
+                        <h4>55.98%</h4>
+                        <p>Población en condición de pobreza (INEI, 2015)</p>
+                    </div>
+                    <div class="indicador">
+                        <h4>38.9%</h4>
+                        <p>Niños menores de 5 años con desnutrición crónica</p>
+                    </div>
+                    <div class="indicador">
+                        <h4>88.64%</h4>
+                        <p>Viviendas sin acceso a servicios higiénicos</p>
+                    </div>
+                    <div class="indicador">
+                        <h4>53.9%</h4>
+                        <p>Brecha en servicios de telefonía rural</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cultura-section">
+            <div class="cultura-container">
+                <div class="frase-final slide-up">
+                    <p>“La cultura andina vive en cada papa nativa, en cada familia y en cada comunidad que la cultiva.”</p>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer-museo">
+            <div class="footer-container">
+                <div class="footer-info">
+                    <img src="img/museo/logo123.png" alt="Logo empresa" class="footer-logo">
+                    <p class="footer-descripcion">
+                        Cooperacion para el desarrollo CEDES
+                    </p>
+                </div>
+
+                <div class="footer-social">
+                    <a href="#" title="Facebook" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" title="Instagram" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" title="YouTube" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#" title="TikTok" target="_blank"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+
+                <div class="footer-contacto">
+                    <p><i class="fa-solid fa-phone"></i> +51 964 643 476</p>
+                    <p><i class="fa-solid fa-envelope"></i> Cedes@yahoo.es</p>
+                    <p><i class="fa-solid fa-location-dot"></i> Pazos – Huancavelica, Perú</p>
+                </div>
+
+                <div class="footer-creditos">
+                    <p>© 2025 Museo Vivo de la Papa Nativa – Todos los derechos reservados</p>
+                </div>
+            </div>
+        </footer>
+        </main>
+            <script src="js/main.js"></script>
+            <script src="js/cultura.js"></script>
+    </body>
+</html>
